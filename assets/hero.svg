@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">MARK // NYXLANE</title>
+<desc id="d">AI workflows, vibe coding, IT security. Building with AI, breaking things in security.</desc>
+<style>
+.m{font:500 20px 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.s{font:italic 400 27px 'Iowan Old Style','Palatino Linotype',Georgia,'Times New Roman',serif}
+.a,.b,.c{animation:p 6s steps(4) infinite}.b{animation-duration:8s;animation-delay:-3s}.c{animation-duration:10s;animation-delay:-6s}
+@keyframes p{0%,55%,100%{opacity:.12}70%,85%{opacity:1}}
+.r{animation:r 9s cubic-bezier(.65,0,.35,1) infinite alternate}
+@keyframes r{to{transform:translateX(1056px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#1D2028" stroke-opacity=".55"/></pattern>
+<pattern id="l" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 1H8" stroke="#11131A" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="320" fill="#0B0C10"/>
+<rect width="1200" height="320" fill="url(#l)"/>
+<rect width="1200" height="320" fill="url(#g)"/>
+<g fill="#4B89FF">
+<rect class="a" x="912" y="32" width="14" height="14" opacity="0.35"/>
+<rect class="b" x="912" y="96" width="14" height="14" opacity="0.18"/>
+<rect x="928" y="32" width="14" height="14" opacity="0.18"/>
+<rect x="944" y="80" width="14" height="14" opacity="0.35"/>
+<rect x="960" y="80" width="14" height="14" opacity="0.6"/>
+<rect class="b" x="976" y="48" width="14" height="14" opacity="0.18"/>
+<rect x="992" y="64" width="14" height="14" opacity="0.18"/>
+<rect class="c" x="1008" y="48" width="14" height="14" opacity="0.35"/>
+<rect x="1008" y="80" width="14" height="14" opacity="0.6"/>
+<rect class="a" x="1008" y="96" width="14" height="14" opacity="0.18"/>
+<rect class="c" x="1024" y="32" width="14" height="14" opacity="0.18"/>
+<rect class="a" x="1024" y="48" width="14" height="14" opacity="1"/>
+<rect class="b" x="1024" y="64" width="14" height="14" opacity="0.35"/>
+<rect class="c" x="1024" y="96" width="14" height="14" opacity="0.35"/>
+<rect class="a" x="1040" y="32" width="14" height="14" opacity="0.18"/>
+<rect x="1040" y="48" width="14" height="14" opacity="0.18"/>
+<rect class="b" x="1040" y="64" width="14" height="14" opacity="0.6"/>
+<rect x="1040" y="96" width="14" height="14" opacity="1"/>
+<rect x="1056" y="80" width="14" height="14" opacity="0.35"/>
+<rect x="1056" y="96" width="14" height="14" opacity="0.6"/>
+<rect x="1072" y="48" width="14" height="14" opacity="0.18"/>
+<rect class="c" x="1072" y="64" width="14" height="14" opacity="0.35"/>
+<rect x="1072" y="80" width="14" height="14" opacity="0.6"/>
+<rect x="1072" y="96" width="14" height="14" opacity="1"/>
+<rect class="a" x="1088" y="48" width="14" height="14" opacity="0.35"/>
+<rect x="1088" y="64" width="14" height="14" opacity="0.35"/>
+<rect x="1088" y="96" width="14" height="14" opacity="0.35"/>
+<rect class="b" x="1104" y="32" width="14" height="14" opacity="0.35"/>
+<rect class="a" x="1104" y="48" width="14" height="14" opacity="1"/>
+<rect class="a" x="1104" y="64" width="14" height="14" opacity="0.18"/>
+<rect x="1104" y="80" width="14" height="14" opacity="0.6"/>
+<rect class="c" x="1104" y="96" width="14" height="14" opacity="1"/>
+<rect class="b" x="1120" y="32" width="14" height="14" opacity="1"/>
+<rect x="1120" y="48" width="14" height="14" opacity="0.18"/>
+<rect class="a" x="1120" y="64" width="14" height="14" opacity="0.18"/>
+<rect x="1120" y="80" width="14" height="14" opacity="0.18"/>
+<rect class="a" x="1120" y="96" width="14" height="14" opacity="1"/>
+<rect x="1136" y="32" width="14" height="14" opacity="0.35"/>
+<rect class="b" x="1136" y="48" width="14" height="14" opacity="0.35"/>
+<rect x="1136" y="64" width="14" height="14" opacity="1"/>
+<rect class="c" x="1136" y="96" width="14" height="14" opacity="0.35"/>
+</g>
+<text class="m" x="48" y="50" fill="#7A8091">building with AI,</text>
+<text class="m" x="48" y="78" fill="#7A8091">breaking things in security.</text>
+<path fill="#F2F0EB" d="M48 126.9V214H65.9V152.9H66.2L87.5 214H102.3L123.6 152.3H123.8V214H141.8V126.9H114.8L95.6 186.8H95.3L74.9 126.9ZM181.3 180.3 192.6 148.4H192.9L203.8 180.3ZM183.1 126.9 150.2 214H169.4L176.3 194.6H208.8L215.4 214H235.3L202.7 126.9ZM262.7 166.3V141.8H283.7Q290.3 141.8 293.6 144.7Q296.9 147.5 296.9 153.9Q296.9 160.5 293.6 163.4Q290.3 166.3 283.7 166.3ZM243.6 126.9V214H262.7V180H281.9Q289.1 180 292.2 183.2Q295.4 186.3 296.4 193.1Q297.1 198.4 297.5 204.1Q297.8 209.9 299.4 214H318.6Q317.2 212.2 316.6 209.5Q315.9 206.9 315.6 204Q315.3 201.1 315.2 198.3Q315 195.5 314.9 193.4Q314.7 190.1 314 186.8Q313.3 183.5 311.9 180.8Q310.4 178 308.1 176Q305.8 174 302.2 173V172.8Q309.6 169.9 312.8 164.3Q316 158.6 316 151Q316 146 314.2 141.6Q312.5 137.3 309.1 134Q305.8 130.7 301.1 128.8Q296.4 126.9 290.5 126.9ZM332.4 126.9V214H351.5V186L362.5 174.9L388.7 214H412.7L375.4 161.3L409.4 126.9H385.5L351.5 163V126.9ZM582.3 126.9V214H600.2V155.7H600.5L636.7 214H655.8V126.9H637.9V185.3H637.7L601.3 126.9ZM696 180.1V214H715.1V180.6L747.4 126.9H726.1L705.8 161.3L685.5 126.9H664ZM776.8 168.4 746.4 214H767.9L787.3 183.9L806.3 214H829.1L798.8 168.5L826.7 126.9H805.7L788 154.7L771 126.9H748.8ZM837.5 126.9V214H899.1V197.9H856.7V126.9ZM932.5 180.3 943.9 148.4H944.1L955.1 180.3ZM934.3 126.9 901.4 214H920.7L927.5 194.6H960.1L966.7 214H986.5L954 126.9ZM994.8 126.9V214H1012.8V155.7H1013L1049.2 214H1068.4V126.9H1050.4V185.3H1050.2L1013.8 126.9ZM1085.9 126.9V214H1152V197.9H1105.1V176.6H1147.2V161.7H1105.1V143H1151V126.9Z"/>
+<path fill="#4B89FF" d="M480 124.9 446.1 216H459.9L493.9 124.9ZM526 124.9 492.1 216H505.9L539.9 124.9Z"/>
+<path d="M48 248.5H1152" stroke="#1D2028" stroke-width="1"/>
+<rect class="r" x="48" y="247" width="48" height="3" fill="#4B89FF"/>
+<text class="m" x="48" y="286" fill="#F2F0EB">AI workflows · vibe coding · IT security</text>
+<text class="s" x="1152" y="287" text-anchor="end" fill="#7A8091">posting as I go</text>
+<rect x=".5" y=".5" width="1199" height="319" fill="none" stroke="#1D2028"/>
+</svg>
